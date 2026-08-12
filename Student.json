@@ -1,0 +1,38 @@
+[
+    {
+        "Roll No": "01",
+        "Name": "Basaveshwar",
+        "Age": "21",
+        "Gender": "Male",
+        "Email": "bashu@gmail.com",
+        "Phone": "1234512345",
+        "Course": "BSc Computer Science"
+    },
+    {
+        "Roll No": "02",
+        "Name": "Meghana Reddy",
+        "Age": "21",
+        "Gender": "Female",
+        "Email": "meghana@gmail.com",
+        "Phone": "1234561234",
+        "Course": "BTech"
+    },
+    {
+        "Roll No": "03",
+        "Name": "Shiva",
+        "Age": "18",
+        "Gender": "Male",
+        "Email": "shiva@gmail.com",
+        "Phone": "1234567891",
+        "Course": "Other"
+    },
+    {
+        "Roll No": "04",
+        "Name": "Nithin",
+        "Age": "25",
+        "Gender": "Male",
+        "Email": "nithin@gmail.com",
+        "Phone": "1234567812",
+        "Course": "MCA"
+    }
+]
